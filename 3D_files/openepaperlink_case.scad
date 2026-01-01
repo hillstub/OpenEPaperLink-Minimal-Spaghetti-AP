@@ -67,12 +67,11 @@ module base(){
         translate([2*wall, 2*wall, 0]) cylinders(d=3.5, h=z_size-wall, xs=x_size-2*wall, ys=y_size-2*wall);
         translate([2*wall, 2*wall, z_size-wall-4]) cylinders(d=2, h=4, xs=x_size-2*wall, ys=y_size-2*wall);
     }
+
+    translate([wall + side_padding, wall+2, wall]) board_raisers();
 }
 
-/*
-base();
-translate([wall + side_padding, wall+2, wall]) board_raisers();
-*/
+
 
 module board_raisers(){
     // ESP32-S3
@@ -107,6 +106,10 @@ module lid(){
         }
     }
 }
+
+
+
+base();
 
 lid();
 
