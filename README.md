@@ -132,6 +132,7 @@ The enclosure is designed to hold both the ESP32-S3 and ESP32-C6 boards securely
 |:---:|:---:|
 | <img src="imgs/img1.jpg" height="300"> | <img src="imgs/img2.jpg" height="300"> |
 | <img src="imgs/img3.jpg" height="300"> | <img src="imgs/img4.jpg" height="300"> |
+| <img src="imgs/img5.jpg" height="300"> |  |
 
 ## Assembly
 
