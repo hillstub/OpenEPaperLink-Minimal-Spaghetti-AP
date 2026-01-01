@@ -8,7 +8,7 @@ Unlike the standard setup, this method involves **manually pre-flashing both chi
 
 *   **ESP32-S3 Controller**: [ESP32-S3 DevKit C - N32R16V](https://nl.aliexpress.com/item/1005003979778978.html) (or compatible)
 > [!IMPORTANT]
-> Make sure to distinguish between the N32 (or N16) versions. Versions with less flash memory will **not** work.
+> Make sure to pick the N32 (or N16) version. Versions with less flash memory will **not** work.
 *   **ESP32-C6**: [ESP32-C6 DevKit C](https://nl.aliexpress.com/item/1005005087160183.html)
 *   **Wiring**: Jumper cables (Dupont wires)
 *   **Enclosure**: 3D Printed Case ([3D_files](./3D_files/))
